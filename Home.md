@@ -131,6 +131,9 @@ class IconLoader: public QObject
     public:
     Q_INVOKABLE QPixmap getIconFromTheme(QString name, int width, int height);
 };
+
+
+#endif //_MODULES_ICONLOADER_H
 ```
 `IconLoader.cpp`
 ```cpp
