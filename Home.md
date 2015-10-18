@@ -78,7 +78,7 @@ Output:
 ##### Process
 
     Array<String> argv
-    String Platform
+    String platform
     String getEnv(String name)
 
 Example:
