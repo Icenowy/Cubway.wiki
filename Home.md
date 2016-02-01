@@ -6,6 +6,7 @@ Unlike other WebApp containers, there is no concept of manifest file in cubway. 
 
 - <code>win_title</code> is the title of the window
 - <code>win_size</code> is the size of the window (format: 320x240)
+- <code>win_fullscreen</code> determines whether the windows shows fullscreen
 - <code>win_position</code> determines whether the window shows in the center of the screen (specify value "center" to put it in the center of the screen)
 - <code>win_flag</code> is either "below" or "above"
 - <code>win_scrollbar</code> determines the scroll bar status (see [Test/scrollbar](https://github.com/Icenowy/Cubway/tree/master/Test/scrollbar) for detail)
