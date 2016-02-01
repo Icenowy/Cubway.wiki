@@ -72,7 +72,7 @@ console.log(fs.list('/sys'));
 Output:
 ```
 17178.79 26105.10
-[".", "..", "block", "bus", "class", "dev", "devices", "firmware", "fs", "hypervisor", "kernel", "module", "power"]
+["block", "bus", "class", "dev", "devices", "firmware", "fs", "hypervisor", "kernel", "module", "power"]
 ```
     
 ##### Process
@@ -80,6 +80,7 @@ Output:
     Array<String> argv
     String platform
     String getEnv(String name)
+    Object exec(String cmd, Array<String> args)
 
 Example:
 ```javascript
