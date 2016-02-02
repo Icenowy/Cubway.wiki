@@ -82,6 +82,8 @@ Output:
     String platform
     String getEnv(String name)
     Object exec(String cmd, Array<String> args)
+    bool execDetached(String cmd, Array<String> args)
+    void quit()
 
 Example:
 ```javascript
