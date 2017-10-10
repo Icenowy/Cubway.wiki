@@ -10,7 +10,9 @@ Unlike other WebApp containers, there is no concept of manifest file in cubway. 
 - <code>win_position</code> determines whether the window shows in the center of the screen (specify value "center" to put it in the center of the screen)
 - <code>win_flag</code> is either "below" or "above"
 - <code>win_scrollbar</code> determines the scroll bar status (see [Test/scrollbar](https://github.com/Icenowy/Cubway/tree/master/Test/scrollbar) for detail)
-- <code>init_script</code> is the JavaScript script to be evaluated when the page is loaded.
+- <code>win_frameless</code> makes the window frameless if set
+- <code>win_transparent</code> makes the background of the window to be transparent if set
+- <code>init_script</code> is the JavaScript script to be evaluated when the page is loaded
 
 All of above are optional. There is an example:
 
